@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="student-dashboard.html" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="student-timetable.html" class="menu-item"><i class="fas fa-user-graduate"></i><span>Timetable</span></a>
+        <a href="student-assignment.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Assignments</span></a>
+        <a href="student-grade.html" class="menu-item"><i class="fas fa-book"></i><span>Grades</span></a>
+        <a href="student-reportcard.html" class="menu-item"><i class="fas fa-calendar"></i><span>Report Card</span></a>
+        <a href="student-sm.html" class="menu-item"><i class="fas fa-list"></i><span>Study Materials</span></a>
+        <a href="student-game.html" class="menu-item"><i class="fas fa-bell"></i><span>Gamification</span></a>
+        <a href="student-counselling.html" class="menu-item"><i class="fas fa-bus"></i><span>Counselling</span></a>
+        <a href="student-clubs.html" class="menu-item"><i class="fas fa-bed"></i><span>Clubs & Societies</span></a>
+        <a href="student-library.html" class="menu-item"><i class="fas fa-bed"></i><span>Library Access</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-bed"></i><span>Fee Status</span></a>
+        <a href="messages.html" class="menu-item"><i class="fas fa-bed"></i><span>Messages</span></a>
+        <a href="announcements.html" class="menu-item"><i class="fas fa-bed"></i><span>Announcements</span></a>
+        <a href="student-profile.html" class="menu-item"><i class="fas fa-bed"></i><span>Profile</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+<!-- ===== FEE STATUS ===== -->
+<main class="content">
+  <h1 class="welcome">Fee Status</h1>
+  <p class="sub">Check your payments, pending fees, and download receipts.</p>
+
+  <!-- SUMMARY CARDS -->
+  <div class="fee-summary">
+    <div class="fee-card paid">
+      <h3>Paid</h3>
+      <p>₦120,000</p>
+    </div>
+    <div class="fee-card pending">
+      <h3>Pending</h3>
+      <p>₦30,000</p>
+    </div>
+    <div class="fee-card due">
+      <h3>Overdue</h3>
+      <p>₦10,000</p>
+    </div>
+  </div>
+
+  <!-- FEE TABLE -->
+  <section class="fee-table-section">
+    <h2>Payment Breakdown</h2>
+    <table class="fee-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Amount (₦)</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-item="School Fees" data-amount="80000" data-status="Paid" data-date="2025-09-10">
+          <td>School Fees</td>
+          <td>80,000</td>
+          <td><span class="badge paid">Paid</span></td>
+          <td><button class="view-receipt">View Receipt</button></td>
+        </tr>
+        <tr data-item="Library Fee" data-amount="20000" data-status="Paid" data-date="2025-10-01">
+          <td>Library Fee</td>
+          <td>20,000</td>
+          <td><span class="badge paid">Paid</span></td>
+          <td><button class="view-receipt">View Receipt</button></td>
+        </tr>
+        <tr data-item="Party Contribution" data-amount="30000" data-status="Pending" data-date="-">
+          <td>Party Contribution</td>
+          <td>30,000</td>
+          <td><span class="badge pending">Pending</span></td>
+          <td><button disabled>Pending</button></td>
+        </tr>
+        <tr data-item="Sports Fee" data-amount="10000" data-status="Due" data-date="-">
+          <td>Sports Fee</td>
+          <td>10,000</td>
+          <td><span class="badge due">Due</span></td>
+          <td><button class="pay-now">Pay Now</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- RECEIPT MODAL -->
+<div class="modal" id="receiptModal">
+  <div class="modal-content receipt-card" id="receiptCard">
+    <span class="close-modal" id="closeReceiptModal">&times;</span>
+    
+    <div class="receipt-header">
+      <img src="school-logo.png" alt="School Logo" class="receipt-logo">
+      <div class="receipt-title">
+        <h2>CATHOLIC SCHOOL SYSTEM</h2>
+        <p><strong>Student Payment Clearance Slip</strong></p>
+        <p class="receipt-date" id="receiptDate"></p>
+      </div>
+    </div>
+
+    <hr>
+
+    <div id="receiptDetails" class="receipt-body"></div>
+
+    <hr>
+
+    <div class="receipt-footer">
+      <p><strong>Cleared By:</strong> Bursary Department</p>
+      <div class="signature-line">
+        <span>Authorized Signature</span>
+      </div>
+      <p class="thank-you">Thank you for your payment!</p>
+    </div>
+
+    <button class="btn print-btn" id="printReceiptBtn">
+      🖨️ Print Clearance Slip
+    </button>
+  </div>
+</div>
+
+</main>
+
+
+
+
+<footer class="site-footer">
+  <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+</footer>
+
+
+  <script src="js/script.js"></script>
+  <script src="js/studentfees.js"></script>
+</body>
+</html>

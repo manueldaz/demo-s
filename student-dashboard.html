@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="#" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="student-timetable.html" class="menu-item"><i class="fas fa-user-graduate"></i><span>Timetable</span></a>
+        <a href="student-assignment.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Assignments</span></a>
+        <a href="student-grade.html" class="menu-item"><i class="fas fa-book"></i><span>Grades</span></a>
+        <a href="student-reportcard.html" class="menu-item"><i class="fas fa-calendar"></i><span>Report Card</span></a>
+        <a href="student-sm.html" class="menu-item"><i class="fas fa-list"></i><span>Study Materials</span></a>
+        <a href="student-game.html" class="menu-item"><i class="fas fa-bell"></i><span>Gamification</span></a>
+        <a href="student-counselling.html" class="menu-item"><i class="fas fa-bus"></i><span>Counselling</span></a>
+        <a href="student-clubs.html" class="menu-item"><i class="fas fa-bed"></i><span>Clubs & Societies</span></a>
+        <a href="student-library.html" class="menu-item"><i class="fas fa-bed"></i><span>Library Access</span></a>
+        <a href="student-fee.html" class="menu-item"><i class="fas fa-bed"></i><span>Fee Status</span></a>
+        <a href="messages.html" class="menu-item"><i class="fas fa-bed"></i><span>Messages</span></a>
+        <a href="announcements.html" class="menu-item"><i class="fas fa-bed"></i><span>Announcements</span></a>
+        <a href="student-profile.html" class="menu-item"><i class="fas fa-bed"></i><span>Profile</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <!-- CONTENT -->
+<main class="content">
+  <!-- WELCOME HEADER -->
+  <section class="welcome-section">
+    <div class="welcome-text">
+      <h1  class="welcome"><span class="welcome-name">Diane</span><br> Welcome back!</h1>
+      <p class="sub">Here’s what’s happening around AMGCSS today.</p>
+    </div>
+  </section>
+
+  <!-- QUICK STATS -->
+  <section class="grid grid-4 stats-grid">
+    <div class="card stat-card stat-blue">
+      <small>Attendance</small>
+      <h2>95%</h2>
+      <i class="fas fa-calendar-check stat-icon"></i>
+    </div>
+    <div class="card stat-card stat-pink">
+      <small>Average Grade</small>
+      <h2>B+ (82%)</h2>
+      <i class="fas fa-chart-line stat-icon"></i>
+    </div>
+    <div class="card stat-card stat-soft">
+      <small>Subjects Enrolled</small>
+      <h2>8</h2>
+      <i class="fas fa-book-open stat-icon"></i>
+    </div>
+    <div class="card stat-card stat-blue">
+      <small>Assignments Due</small>
+      <h2>3</h2>
+      <i class="fas fa-tasks stat-icon"></i>
+    </div>
+  </section>
+
+  <!-- MAIN LAYOUT -->
+  <section class="layout">
+    <!-- LEFT COLUMN -->
+    <div class="col col-left">
+
+      <!-- CLASS ROUTINE -->
+      <div class="card">
+        <div class="card-head">
+          <h3>Today’s Schedule</h3>
+          <button class="btn">View Full Timetable</button>
+        </div>
+        <ul class="schedule-list">
+          <li><span>8:00 AM</span> Mathematics — Room 101</li>
+          <li><span>9:00 AM</span> English — Room 203</li>
+          <li><span>10:00 AM</span> Chemistry — Lab 2</li>
+          <li><span>11:30 AM</span> History — Room 108</li>
+        </ul>
+      </div>
+
+      <!-- UPCOMING EXAMS -->
+      <div class="card">
+        <h3>Upcoming Exams</h3>
+        <ul class="exam-list">
+          <li><strong>Math Midterm</strong> — Nov 5, 8:00 AM</li>
+          <li><strong>English Oral</strong> — Nov 7, 10:00 AM</li>
+          <li><strong>Biology Lab</strong> — Nov 10, 11:00 AM</li>
+        </ul>
+        <button class="btn btn-dark">View All Exams</button>
+      </div>
+
+      <!-- RECENT GRADES -->
+      <div class="card">
+        <h3>Recent Grades</h3>
+        <table class="table">
+          <thead>
+            <tr><th>Subject</th><th>Score</th><th>Grade</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Mathematics</td><td>92</td><td>A</td></tr>
+            <tr><td>English</td><td>81</td><td>B+</td></tr>
+            <tr><td>Biology</td><td>88</td><td>A-</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- NOTICES -->
+      <div class="card">
+        <h3>Notices & Announcements</h3>
+        <ul class="notifications">
+          <li>
+            <div class="note-title">School Closed on Friday (Staff Training)</div>
+            <div class="note-meta">Oct 26 • 2:30 PM</div>
+          </li>
+          <li>
+            <div class="note-title">Science Fair Registration Open</div>
+            <div class="note-meta">Oct 24 • 11:00 AM</div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <aside class="col col-right">
+
+      <!-- LIBRARY -->
+      <div class="card small-card">
+        <h4>Library Summary</h4>
+        <ul class="library-list">
+          <li>Borrowed Books <span>2</span></li>
+          <li>Due Soon <span>1</span></li>
+          <li>Overdue <span>0</span></li>
+        </ul>
+        <button class="btn">View Library</button>
+      </div>
+
+      <!-- COURSE STATS -->
+      <div class="card small-card">
+        <h4>Performance Overview</h4>
+        <div class="donut" aria-hidden="true">
+          <svg viewBox="0 0 36 36" class="circular">
+            <path class="circle-bg" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831"/>
+            <path class="circle" stroke-dasharray="75,25" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831"/>
+          </svg>
+          <div class="donut-center">Progress<br><strong>75%</strong></div>
+        </div>
+      </div>
+
+      <!-- STAR STUDENTS -->
+      <div class="card small-card">
+        <h4>Star Students</h4>
+        <ul class="top-students">
+          <li>Diana Plenty <span>91%</span></li>
+          <li>John Millar <span>90%</span></li>
+          <li>Evelyn Harper <span>89%</span></li>
+        </ul>
+      </div>
+
+      <!-- NOTIFICATIONS -->
+      <div class="card small-card">
+        <h4>Notifications</h4>
+        <ul class="notifications">
+          <li>Math Assignment due tomorrow <span>1h ago</span></li>
+          <li>New message from Mr. Joseph <span>3h ago</span></li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+</footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

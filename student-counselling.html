@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="student-dashboard.html" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="student-timetable.html" class="menu-item"><i class="fas fa-user-graduate"></i><span>Timetable</span></a>
+        <a href="student-assignment.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Assignments</span></a>
+        <a href="student-grade.html" class="menu-item"><i class="fas fa-book"></i><span>Grades</span></a>
+        <a href="student-reportcard.html" class="menu-item"><i class="fas fa-calendar"></i><span>Report Card</span></a>
+        <a href="student-sm.html" class="menu-item"><i class="fas fa-list"></i><span>Study Materials</span></a>
+        <a href="student-game.html" class="menu-item"><i class="fas fa-bell"></i><span>Gamification</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-bus"></i><span>Counselling</span></a>
+        <a href="student-clubs.html" class="menu-item"><i class="fas fa-bed"></i><span>Clubs & Societies</span></a>
+        <a href="student-library.html" class="menu-item"><i class="fas fa-bed"></i><span>Library Access</span></a>
+        <a href="student-fee.html" class="menu-item"><i class="fas fa-bed"></i><span>Fee Status</span></a>
+        <a href="messages.html" class="menu-item"><i class="fas fa-bed"></i><span>Messages</span></a>
+        <a href="announcements.html" class="menu-item"><i class="fas fa-bed"></i><span>Announcements</span></a>
+        <a href="student-profile.html" class="menu-item"><i class="fas fa-bed"></i><span>Profile</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+<!-- CONTENT -->
+<main class="content">
+  <h1 class="welcome">Counselling</h1>
+  <p class="sub">Connect with your school counselor for support and guidance.</p>
+
+  <!-- COUNSELLING REQUEST FORM -->
+  <section class="card">
+    <h3>Request a Counselling Session</h3>
+    <form id="counsellingForm" class="counselling-form">
+      <div class="form-group">
+        <label for="counselType">Type of Counselling</label>
+        <select id="counselType" required>
+          <option value="">Select</option>
+          <option>Academic</option>
+          <option>Personal</option>
+          <option>Career</option>
+          <option>Behavioural</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="counselMessage">Describe Your Concern</label>
+        <textarea id="counselMessage" rows="4" placeholder="Write a brief note to your counselor..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-blue">Submit Request</button>
+    </form>
+  </section>
+
+  <!-- UPCOMING + PAST SESSIONS -->
+  <section class="layout" style="margin-top: 20px;">
+    <div class="col col-left">
+      <div class="card">
+        <h3>Upcoming Sessions</h3>
+        <ul class="session-list">
+          <li>
+            <div>
+              <strong>Academic Guidance</strong><br>
+              <small>With: Mrs. Kemi</small><br>
+              <small>Date: Oct 31, 2025 • 2:00 PM</small>
+            </div>
+            <span class="status upcoming">Scheduled</span>
+          </li>
+          <li>
+            <div>
+              <strong>Career Counselling</strong><br>
+              <small>With: Mr. Ade</small><br>
+              <small>Date: Nov 3, 2025 • 10:30 AM</small>
+            </div>
+            <span class="status upcoming">Scheduled</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="col col-right">
+      <div class="card">
+        <h3>Past Sessions</h3>
+        <ul class="session-list past">
+          <li>
+            <div>
+              <strong>Personal Counselling</strong><br>
+              <small>With: Mrs. Grace</small><br>
+              <small>Date: Oct 14, 2025</small>
+            </div>
+            <span class="status done">Completed</span>
+          </li>
+          <li>
+            <div>
+              <strong>Behavioural Support</strong><br>
+              <small>With: Mr. Musa</small><br>
+              <small>Date: Sep 28, 2025</small>
+            </div>
+            <span class="status done">Completed</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+
+  <!-- RESOURCES -->
+  <section class="card tips-section" style="margin-top: 20px;">
+    <h3>Motivational Tips & Resources</h3>
+    <ul class="tips-list">
+      <li>💡 "Consistency beats talent when talent doesn’t work hard."</li>
+      <li>🎯 Set small academic goals each week and reward yourself.</li>
+      <li>🧘 Take breaks, breathe, and maintain a healthy school-life balance.</li>
+      <li>🤝 Reach out to teachers or counselors when you feel overwhelmed.</li>
+    </ul>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+</footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

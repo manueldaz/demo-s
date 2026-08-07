@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Students</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Reuse same markup as index but with active menu link updated -->
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text"><span class="logo-title">AMGCSS</span></div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu"><i class="fas fa-times"></i></button>
+      </div>
+      <nav class="menu">
+        <a href="index.html" class="menu-item"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="students.html" class="menu-item active"><i class="fas fa-user-graduate"></i><span>Students</span></a>
+        <a href="teachers.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Teachers</span></a>
+        <a href="library.html" class="menu-item"><i class="fas fa-book"></i><span>Library</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-calendar"></i><span>Routine</span></a>
+      </nav>
+
+      <div class="upgrade-cta">
+        <div class="rocket"><i class="fas fa-rocket"></i></div>
+        <div><div class="small">You're on the Free plan.</div><button class="btn-cta">Upgrade</button></div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+        <div class="search-wrap"><i class="fas fa-search search-icon"></i><input id="searchInput" class="search" type="search" placeholder="Search anything here" /></div>
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar"><div class="profile-info"><div class="name">Luke J R</div><div class="role">Admin</div></div><i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <h1>Students</h1>
+        <p class="sub">Manage student records, classes and progress.</p>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Student List</h3>
+            <div class="actions">
+              <input class="small-search" placeholder="Search students..." id="studentSearch" />
+              <button class="btn">Add student</button>
+            </div>
+          </div>
+
+          <table class="table full">
+            <thead><tr><th>Name</th><th>Class</th><th>ID</th><th>Contact</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td>Evelyn Harper</td><td>06</td><td>PRE43178</td><td>+234 800 000 000</td><td><button class="btn-sm">View</button></td></tr>
+              <tr><td>Diana Plenty</td><td>04</td><td>PRE43174</td><td>+234 800 000 001</td><td><button class="btn-sm">View</button></td></tr>
+              <tr><td>John Millar</td><td>03</td><td>PRE43187</td><td>+234 800 000 002</td><td><button class="btn-sm">View</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div>© <span id="year2"></span> AMGCSS — All rights reserved</div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

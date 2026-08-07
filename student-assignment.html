@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="student-dashboard.html" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="student-timetable.html" class="menu-item"><i class="fas fa-user-graduate"></i><span>Timetable</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Assignments</span></a>
+        <a href="student-grade.html" class="menu-item"><i class="fas fa-book"></i><span>Grades</span></a>
+        <a href="student-reportcard.html" class="menu-item"><i class="fas fa-calendar"></i><span>Report Card</span></a>
+        <a href="student-sm.html" class="menu-item"><i class="fas fa-list"></i><span>Study Materials</span></a>
+        <a href="student-game.html" class="menu-item"><i class="fas fa-bell"></i><span>Gamification</span></a>
+        <a href="student-counselling.html" class="menu-item"><i class="fas fa-bus"></i><span>Counselling</span></a>
+        <a href="student-clubs.html" class="menu-item"><i class="fas fa-bed"></i><span>Clubs & Societies</span></a>
+        <a href="student-library.html" class="menu-item"><i class="fas fa-bed"></i><span>Library Access</span></a>
+        <a href="student-fee.html" class="menu-item"><i class="fas fa-bed"></i><span>Fee Status</span></a>
+        <a href="messages.html" class="menu-item"><i class="fas fa-bed"></i><span>Messages</span></a>
+        <a href="announcements.html" class="menu-item"><i class="fas fa-bed"></i><span>Announcements</span></a>
+        <a href="student-profile.html" class="menu-item"><i class="fas fa-bed"></i><span>Profile</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+<main class="content">
+  <h1 class="welcome">Assignments</h1>
+  <p class="sub">Check and submit your assignments for each subject.</p>
+
+  <!-- FILTER SECTION -->
+  <section class="card filter-section">
+    <h3>Filter Assignments</h3>
+    <div class="filters">
+      <select>
+        <option selected>All Subjects</option>
+        <option>Mathematics</option>
+        <option>English</option>
+        <option>Biology</option>
+        <option>Computer Science</option>
+      </select>
+
+      <select>
+        <option selected>All Status</option>
+        <option>Pending</option>
+        <option>Submitted</option>
+        <option>Graded</option>
+      </select>
+
+      <button class="btn btn-blue">Apply Filter</button>
+    </div>
+  </section>
+
+  <!-- ASSIGNMENT LIST -->
+  <section class="card assignments-card">
+    <h3>Current Assignments</h3>
+    <table class="table assignment-table">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Title</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Mathematics</td>
+          <td>Algebra Equations Practice</td>
+          <td>Nov 1, 2025</td>
+          <td><span class="status pending">Pending</span></td>
+          <td><button class="btn btn-soft" data-modal="submitModal">Submit</button></td>
+        </tr>
+        <tr>
+          <td>English</td>
+          <td>Essay on “My Future Career”</td>
+          <td>Nov 3, 2025</td>
+          <td><span class="status submitted">Submitted</span></td>
+          <td><button class="btn btn-blue" data-modal="viewModal">View</button></td>
+        </tr>
+        <tr>
+          <td>Biology</td>
+          <td>Cell Structure Diagram</td>
+          <td>Oct 29, 2025</td>
+          <td><span class="status graded">Graded</span></td>
+          <td><button class="btn btn-pink" data-modal="resultModal">View Result</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- UPLOAD SECTION -->
+  <section class="card upload-card">
+    <h3>Submit Assignment</h3>
+    <form class="upload-form">
+      <div class="form-group">
+        <label>Select Subject</label>
+        <select>
+          <option>Mathematics</option>
+          <option>English</option>
+          <option>Biology</option>
+          <option>Computer Science</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Assignment Title</label>
+        <input type="text" placeholder="Enter assignment title">
+      </div>
+
+      <div class="form-group">
+        <label>Upload File</label>
+        <input type="file" class="file-input">
+      </div>
+
+      <button class="btn btn-blue">Upload</button>
+    </form>
+  </section>
+  <!-- ===== MODALS ===== -->
+
+<!-- SUBMIT ASSIGNMENT MODAL -->
+<div id="submitModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" data-close="submitModal">&times;</span>
+    <h2>Submit Assignment</h2>
+    <form id="submitForm" class="modal-form">
+      <label>Subject</label>
+      <select>
+        <option>Mathematics</option>
+        <option>English</option>
+        <option>Biology</option>
+        <option>Computer Science</option>
+      </select>
+
+      <label>Assignment Title</label>
+      <input type="text" placeholder="Enter assignment title">
+
+      <label>Upload File</label>
+      <input type="file" class="file-input">
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-soft" data-close="submitModal">Cancel</button>
+        <button type="submit" class="btn btn-blue">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- VIEW SUBMISSION MODAL -->
+<div id="viewModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" data-close="viewModal">&times;</span>
+    <h2>Submitted Assignment</h2>
+    <p><strong>Subject:</strong> English</p>
+    <p><strong>Title:</strong> Essay on “My Future Career”</p>
+    <p><strong>Submitted On:</strong> Oct 26, 2025</p>
+    <p><strong>Status:</strong> Submitted</p>
+
+    <div class="file-preview">
+      <i class="fas fa-file-alt"></i>
+      <span>My_Future_Career_Essay.pdf</span>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-soft" data-close="viewModal">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- VIEW RESULT MODAL -->
+<div id="resultModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" data-close="resultModal">&times;</span>
+    <h2>Graded Assignment</h2>
+    <p><strong>Subject:</strong> Biology</p>
+    <p><strong>Title:</strong> Cell Structure Diagram</p>
+    <p><strong>Score:</strong> <span class="score">92%</span></p>
+    <p><strong>Teacher Comment:</strong> Excellent work with clear labeling and structure!</p>
+
+    <div class="marked-icon">
+      <i class="fas fa-check-circle"></i>
+      <span>Marked</span>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-soft" data-close="resultModal">Close</button>
+    </div>
+  </div>
+</div>
+
+</main>
+
+
+<footer class="site-footer">
+  <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+</footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

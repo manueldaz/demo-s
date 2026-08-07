@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="index.html" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="students.html" class="menu-item"><i class="fas fa-user-graduate"></i><span>Students</span></a>
+        <a href="teachers.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Teachers</span></a>
+        <a href="library.html" class="menu-item"><i class="fas fa-book"></i><span>Library</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-calendar"></i><span>Routine</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-list"></i><span>Exam</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-bell"></i><span>Notice</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-bus"></i><span>Transport</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-bed"></i><span>Hostel</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <!-- CONTENT -->
+      <main class="content">
+        <h1 class="welcome">Welcome.</h1>
+        <p class="sub">Navigate the future of education with AMGCSS.</p>
+
+        <!-- STAT CARDS -->
+        <section class="grid grid-3">
+          <div class="card stat-card stat-pink">
+            <small>Students</small>
+            <h2>15.00K</h2>
+            <i class="fas fa-user-graduate stat-icon"></i>
+          </div>
+
+          <div class="card stat-card stat-blue">
+            <small>Teachers</small>
+            <h2>200</h2>
+            <i class="fas fa-user-tie stat-icon"></i>
+          </div>
+
+          <div class="card stat-card stat-soft">
+            <small>Awards</small>
+            <h2>5.6K</h2>
+            <i class="fas fa-medal stat-icon"></i>
+          </div>
+        </section>
+
+        <!-- MAIN LAYOUT -->
+        <section class="layout">
+          <div class="col col-left">
+            <div class="card">
+              <div class="card-head">
+                <h3>Class Routine</h3>
+                <div class="filters">
+                  <select><option>Select your day</option></select>
+                  <select><option>Select your class</option></select>
+                  <select><option>Section</option></select>
+                </div>
+              </div>
+
+              <div class="routine-cards">
+                <div class="routine small">
+                  <div class="month">October, 2023</div>
+                  <p class="muted">Your October class routine is here.</p>
+                  <button class="btn">Download routine (pdf)</button>
+                </div>
+
+                <div class="routine small alt">
+                  <div class="month">November, 2023</div>
+                  <p class="muted">Your November class routine is here.</p>
+                  <button class="btn btn-dark">Download routine (pdf)</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Star Students</h3>
+              <table class="table">
+                <thead><tr><th></th><th>Name</th><th>ID</th><th>Marks</th><th>Percent</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td><input type="checkbox"></td>
+                    <td>Evelyn Harper</td>
+                    <td>PRE43178</td>
+                    <td>1185</td>
+                    <td>98%</td>
+                  </tr>
+                  <tr class="selected">
+                    <td><input type="checkbox" checked></td>
+                    <td>Diana Plenty</td>
+                    <td>PRE43174</td>
+                    <td>1165</td>
+                    <td>91%</td>
+                  </tr>
+                  <tr>
+                    <td><input type="checkbox"></td>
+                    <td>John Millar</td>
+                    <td>PRE43187</td>
+                    <td>1175</td>
+                    <td>92%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="card">
+              <h3>Notifications</h3>
+              <ul class="notifications">
+                <li>
+                  <div class="note-title">Emergency School Closure</div>
+                  <div class="note-meta">4:00 PM • 15 Aug</div>
+                </li>
+                <li>
+                  <div class="note-title">New Extracurricular Clubs</div>
+                  <div class="note-meta">4:00 PM • 15 Aug</div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="col col-right">
+            <div class="card small-card">
+              <h4>Library</h4>
+              <ul class="library-list">
+                <li>Literature <span>302 files</span></li>
+                <li>Mathematics <span>1872 files</span></li>
+                <li>English <span>575 files</span></li>
+                <li>Science <span>249 files</span></li>
+              </ul>
+            </div>
+
+            <div class="card small-card">
+              <h4>Total Exams</h4>
+              <div class="big-number">256</div>
+              <p class="muted">Here is your total exams ratio this month. <a href="#">view details</a></p>
+            </div>
+
+            <div class="card small-card">
+              <h4>Course Statistics</h4>
+              <div class="donut" aria-hidden="true">
+                <svg viewBox="0 0 36 36" class="circular">
+                  <path class="circle-bg" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831 15.9155 15.9155 0 1 0 0-31.831"/>
+                  <path class="circle" stroke-dasharray="60,40" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831 15.9155 15.9155 0 1 0 0-31.831"/>
+                </svg>
+                <div class="donut-center">Total<br><strong>15000</strong></div>
+              </div>
+            </div>
+
+            <div class="card small-card">
+              <h4>Best Performers</h4>
+              <div class="progress-row"><small>Class 06</small><div class="bar"><div style="width:60%"></div></div></div>
+              <div class="progress-row"><small>Class 04</small><div class="bar"><div style="width:70%"></div></div></div>
+              <div class="progress-row"><small>Class 03</small><div class="bar"><div style="width:72%"></div></div></div>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

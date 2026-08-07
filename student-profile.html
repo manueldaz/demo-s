@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="student-dashboard.html" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="student-timetable.html" class="menu-item"><i class="fas fa-user-graduate"></i><span>Timetable</span></a>
+        <a href="student-assignment.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Assignments</span></a>
+        <a href="student-grade.html" class="menu-item"><i class="fas fa-book"></i><span>Grades</span></a>
+        <a href="student-reportcard.html" class="menu-item"><i class="fas fa-calendar"></i><span>Report Card</span></a>
+        <a href="student-sm.html" class="menu-item"><i class="fas fa-list"></i><span>Study Materials</span></a>
+        <a href="student-game.html" class="menu-item"><i class="fas fa-bell"></i><span>Gamification</span></a>
+        <a href="student-counselling.html" class="menu-item"><i class="fas fa-bus"></i><span>Counselling</span></a>
+        <a href="student-clubs.html" class="menu-item"><i class="fas fa-bed"></i><span>Clubs & Societies</span></a>
+        <a href="student-library.html" class="menu-item"><i class="fas fa-bed"></i><span>Library Access</span></a>
+        <a href="student-fee.html" class="menu-item"><i class="fas fa-bed"></i><span>Fee Status</span></a>
+        <a href="messages.html" class="menu-item"><i class="fas fa-bed"></i><span>Messages</span></a>
+        <a href="announcements.html" class="menu-item"><i class="fas fa-bed"></i><span>Announcements</span></a>
+        <a href="student-profile.html" class="menu-item"><i class="fas fa-bed"></i><span>Profile</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+<!-- ===================== STUDENT PROFILE PAGE ===================== -->
+<main class="content profile-page">
+  <!-- Cover + Avatar -->
+  <div class="profile-cover">
+    <img src="assets/images/cover.jpg" alt="Cover Photo" class="cover-img">
+    <div class="avatar-wrapper">
+      <img src="images/SOPHIX TOWER.png" alt="Profile" class="profile-avatar">
+      
+    </div>
+    <button class="btn idBtn" id="viewIDBtn"><i class="fas fa-id-card"></i> View ID Card</button>
+
+<!-- ====== ID CARD MODAL ====== -->
+<div class="modal" id="idCardModal">
+
+  <div class="modal-content id-modal">
+    <span class="close" id="closeIDModal">&times;</span>
+    <h3 class="modal-title">🎓 Student ID Card</h3>
+
+    <div class="id-card" id="studentIDCard">
+      <div class="id-header">
+        <img src="https://via.placeholder.com/60x60/ffffff/1f2a5a?text=LOGO" alt="School Logo" class="id-logo">
+        <div class="school-info">
+          <h3>AMGCSS</h3>
+          <p>Academic Session: 2025/2026</p>
+        </div>
+      </div>
+
+      <div class="id-body">
+        <div class="id-photo">
+          <img src="https://via.placeholder.com/100x120" alt="Student Photo" class="student-photo">
+        </div>
+        <div class="id-details">
+          <h4 class="student-name">Luke Johnson</h4>
+          <p><strong>ID:</strong> STU2025-0041</p>
+          <p><strong>Class:</strong> SS3 Science</p>
+          <p><strong>Department:</strong> Pure Sciences</p>
+          <p><strong>Date of Issue:</strong> Oct 10, 2025</p>
+        </div>
+      </div>
+
+      <div class="id-footer">
+        <div class="sign-block">
+          <span>______________________</span>
+          <p>Principal’s Signature</p>
+        </div>
+        <div class="barcode">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=STU2025-0041" alt="QR Code">
+        </div>
+      </div>
+    </div>
+
+    <div class="id-actions">
+      <button class="btn btn-blue" id="printIDCard"><i class="fas fa-print"></i> Print</button>
+      <button class="btn btn-outline" id="downloadIDCard"><i class="fas fa-download"></i> Download</button>
+    </div>
+  </div>
+</div>
+
+  </div>
+
+  <!-- Profile Info -->
+  <section class="profile-main">
+    <div class="left-panel">
+      <!-- About Me -->
+      <div class="card about-me">
+        <h3>About Me</h3>
+        <p id="aboutText">I’m a passionate learner who loves technology, science, and creativity. I believe knowledge shared is power multiplied.</p>
+      </div>
+
+      <!-- Favorite Quote -->
+      <div class="card quote">
+        <h3>Favorite Quote</h3>
+        <blockquote>
+          <i>"Education is the most powerful weapon which you can use to change the world."</i>
+          <span>- Nelson Mandela</span>
+        </blockquote>
+      </div>
+
+      <!-- Social Links -->
+      <div class="card socials">
+        <h3>Connect With Me</h3>
+        <div class="social-links">
+          <a href="#" class="social facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social linkedin"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <!-- Basic Info -->
+      <div class="card info-card">
+        <h3>Personal Information</h3>
+        <ul>
+          <li><strong>Full Name:</strong> <span id="studentName">John Doe</span></li>
+          <li><strong>Admission No:</strong> <span id="studentAdmNo">SCH2025-010</span></li>
+          <li><strong>Gender:</strong> <span id="studentGender">Male</span></li>
+          <li><strong>Email:</strong> <span id="studentEmail">johndoe@student.edu</span></li>
+          <li><strong>Phone:</strong> <span id="studentPhone">+234 801 234 5678</span></li>
+          <li><strong>Address:</strong> <span id="studentAddress">123 St. Mary’s Avenue, Lagos</span></li>
+        </ul>
+      </div>
+
+      <!-- Academic Info -->
+      <div class="card info-card">
+        <h3>Academic Details</h3>
+        <ul>
+          <li><strong>Department:</strong> Science</li>
+          <li><strong>Class:</strong> Grade 10</li>
+          <li><strong>Class Teacher:</strong> Mrs. Chioma Okafor</li>
+          <li><strong>Guardian Name:</strong> Mr. David Doe</li>
+          <li><strong>Guardian Contact:</strong> +234 801 555 7821</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== EDIT PROFILE MODAL ===================== -->
+<div id="editProfileModal" class="profile-modal">
+  <div class="profile-modal-content">
+    <span class="close-modal" id="closeEditModal">&times;</span>
+    <h3>Edit Profile</h3>
+
+    <form id="editProfileForm">
+      <label>Full Name</label>
+      <input type="text" id="editName" value="John Doe" required>
+
+      <label>Email</label>
+      <input type="email" id="editEmail" value="johndoe@student.edu" required>
+
+      <label>Phone</label>
+      <input type="text" id="editPhone" value="+234 801 234 5678" required>
+
+      <label>Address</label>
+      <input type="text" id="editAddress" value="123 St. Mary’s Avenue, Lagos">
+
+      <label>About Me</label>
+      <textarea id="editAbout" rows="3">I’m a passionate learner who loves technology...</textarea>
+
+      <button type="submit" class="save-btn">Save Changes</button>
+    </form>
+  </div>
+</div>
+
+<!-- FontAwesome for icons -->
+<script src="https://kit.fontawesome.com/a2b9d4a7c1.js" crossorigin="anonymous"></script>
+
+
+
+<footer class="site-footer">
+  <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+</footer>
+
+
+  <script src="js/studentprofile.js"></script>
+</body>
+</html>

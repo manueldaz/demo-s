@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="student-dashboard.html" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="student-timetable.html" class="menu-item"><i class="fas fa-user-graduate"></i><span>Timetable</span></a>
+        <a href="student-assignment.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Assignments</span></a>
+        <a href="student-grade.html" class="menu-item"><i class="fas fa-book"></i><span>Grades</span></a>
+        <a href="student-reportcard.html" class="menu-item"><i class="fas fa-calendar"></i><span>Report Card</span></a>
+        <a href="student-sm.html" class="menu-item"><i class="fas fa-list"></i><span>Study Materials</span></a>
+        <a href="student-game.html" class="menu-item"><i class="fas fa-bell"></i><span>Gamification</span></a>
+        <a href="student-counselling.html" class="menu-item"><i class="fas fa-bus"></i><span>Counselling</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-bed"></i><span>Clubs & Societies</span></a>
+        <a href="student-library.html" class="menu-item"><i class="fas fa-bed"></i><span>Library Access</span></a>
+        <a href="student-fee.html" class="menu-item"><i class="fas fa-bed"></i><span>Fee Status</span></a>
+        <a href="messages.html" class="menu-item"><i class="fas fa-bed"></i><span>Messages</span></a>
+        <a href="announcements.html" class="menu-item"><i class="fas fa-bed"></i><span>Announcements</span></a>
+        <a href="student-profile.html" class="menu-item"><i class="fas fa-bed"></i><span>Profile</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+<!-- CONTENT -->
+<main class="content">
+  <h1 class="welcome">Clubs & Societies</h1>
+  <p class="sub">Discover and participate in extracurricular activities that match your interests.</p>
+
+  <!-- JOINABLE CLUBS -->
+  <section class="card">
+    <h3>Available Clubs</h3>
+    <div class="clubs-grid">
+      <div class="club-card">
+        <h4>🎨 Art & Creativity Club</h4>
+        <p>Explore drawing, painting, and crafts while expressing your imagination.</p>
+        <button class="btn btn-blue join-btn">Join Club</button>
+      </div>
+
+      <div class="club-card">
+        <h4>💻 Coding & Robotics Society</h4>
+        <p>Learn programming, build robots, and compete in tech challenges.</p>
+        <button class="btn btn-blue join-btn">Join Club</button>
+      </div>
+
+      <div class="club-card">
+        <h4>🎤 Debate & Literary Society</h4>
+        <p>Develop public speaking, writing, and critical thinking skills.</p>
+        <button class="btn btn-blue join-btn">Join Club</button>
+      </div>
+
+      <div class="club-card">
+        <h4>⚽ Sports Club</h4>
+        <p>Participate in football, basketball, athletics, and inter-school competitions.</p>
+        <button class="btn btn-blue join-btn">Join Club</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MY CLUBS -->
+  <section class="card" style="margin-top: 20px;">
+    <h3>My Clubs & Societies</h3>
+    <ul id="myClubsList" class="club-list">
+      <li>
+        <div>
+          <strong>Science Club</strong><br>
+          <small>Next Meeting: Oct 29, 2025 • 3:00 PM</small>
+        </div>
+        <span class="status upcoming">Active Member</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ANNOUNCEMENTS -->
+  <section class="card" style="margin-top: 20px;">
+    <h3>Club Announcements</h3>
+    <ul class="announcement-list">
+      <li>
+        <strong>📢 Debate Society:</strong> Club meeting rescheduled to Oct 31, 2025.
+      </li>
+      <li>
+        <strong>🎨 Art Club:</strong> Art exhibition preparations start next week.
+      </li>
+      <li>
+        <strong>💻 Coding Club:</strong> Hackathon sign-up closes this Friday.
+      </li>
+    </ul>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+</footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

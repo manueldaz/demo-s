@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="student-dashboard.html" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="student-timetable.html" class="menu-item"><i class="fas fa-user-graduate"></i><span>Timetable</span></a>
+        <a href="student-assignment.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Assignments</span></a>
+        <a href="student-grade.html" class="menu-item"><i class="fas fa-book"></i><span>Grades</span></a>
+        <a href="student-reportcard.html" class="menu-item"><i class="fas fa-calendar"></i><span>Report Card</span></a>
+        <a href="student-sm.html" class="menu-item"><i class="fas fa-list"></i><span>Study Materials</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-bell"></i><span>Gamification</span></a>
+        <a href="student-counselling.html" class="menu-item"><i class="fas fa-bus"></i><span>Counselling</span></a>
+        <a href="student-clubs.html" class="menu-item"><i class="fas fa-bed"></i><span>Clubs & Societies</span></a>
+        <a href="student-library.html" class="menu-item"><i class="fas fa-bed"></i><span>Library Access</span></a>
+        <a href="student-fee.html" class="menu-item"><i class="fas fa-bed"></i><span>Fee Status</span></a>
+        <a href="messages.html" class="menu-item"><i class="fas fa-bed"></i><span>Messages</span></a>
+        <a href="announcements.html" class="menu-item"><i class="fas fa-bed"></i><span>Announcements</span></a>
+        <a href="student-profile.html" class="menu-item"><i class="fas fa-bed"></i><span>Profile</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+<main class="content">
+  <h1 class="welcome">Gamification</h1>
+  <p class="sub">Track your achievements, levels, and compete with classmates!</p>
+
+  <!-- PLAYER INFO -->
+  <section class="card player-info">
+    <div class="player-details">
+      <h3>Welcome, <span class="highlight">John Doe</span> 🎯</h3>
+      <p>Current Level: <strong>Level 5</strong></p>
+      <div class="xp-bar">
+        <div class="xp-fill" style="width:70%"></div>
+      </div>
+      <small>XP: 350 / 500</small>
+    </div>
+    <div class="player-rewards">
+      <div class="reward">
+        <span>🏆</span>
+        <p><strong>12</strong><br>Badges</p>
+      </div>
+      <div class="reward">
+        <span>⭐</span>
+        <p><strong>850</strong><br>Points</p>
+      </div>
+      <div class="reward">
+        <span>🔥</span>
+        <p><strong>5</strong><br>Streak Days</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="card achievements">
+    <h3>Achievements</h3>
+    <div class="achievement-grid">
+      <div class="badge">
+        <img src="images/badge1.png" alt="Perfect Attendance">
+        <h4>Perfect Attendance</h4>
+        <small>Earned: Oct 1, 2025</small>
+      </div>
+      <div class="badge">
+        <img src="images/badge2.png" alt="Top Performer">
+        <h4>Top Performer</h4>
+        <small>Earned: Sep 22, 2025</small>
+      </div>
+      <div class="badge locked">
+        <img src="images/badge3.png" alt="Homework Hero">
+        <h4>Homework Hero</h4>
+        <small>Locked</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD -->
+  <section class="card leaderboard">
+    <h3>Leaderboard</h3>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Student</th>
+          <th>Points</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#1</td>
+          <td>Jane Doe</td>
+          <td>920</td>
+        </tr>
+        <tr>
+          <td>#2</td>
+          <td>John Doe</td>
+          <td>850</td>
+        </tr>
+        <tr>
+          <td>#3</td>
+          <td>Samuel Akin</td>
+          <td>830</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- QUESTS -->
+  <!-- QUESTS -->
+<section class="card quests">
+  <h3>Active Quests</h3>
+
+  <div class="quest" data-xp="50">
+    <h4>📘 Submit All Assignments This Week</h4>
+    <p>Reward: +50 XP</p>
+    <button class="btn btn-blue start-btn">Start Quest</button>
+    <div class="quest-progress hidden">
+      <div class="bar"><div class="fill"></div></div>
+      <span class="status"><i class="fas fa-clock"></i> In Progress...</span>
+    </div>
+  </div>
+
+  <div class="quest" data-xp="20">
+    <h4>💬 Participate in Class Discussion</h4>
+    <p>Reward: +20 XP</p>
+    <button class="btn btn-blue start-btn">Start Quest</button>
+    <div class="quest-progress hidden">
+      <div class="bar"><div class="fill"></div></div>
+      <span class="status"><i class="fas fa-clock"></i> In Progress...</span>
+    </div>
+  </div>
+
+  <div class="quest completed" data-xp="100">
+    <h4>🧮 Score Above 80% in Math Test</h4>
+    <p>Reward: +100 XP</p>
+    <div class="quest-progress">
+      <div class="bar"><div class="fill done"></div></div>
+      <span class="status success"><i class="fas fa-check-circle"></i> Completed</span>
+    </div>
+  </div>
+  
+</section>
+
+</main>
+
+
+
+<footer class="site-footer">
+  <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+</footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

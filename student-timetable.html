@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Dashboard — Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/40x40/ffffff/000000?text=S" alt="logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="logo-title">AMGCSS</span>
+        </div>
+        <button id="mobile-close" class="mobile-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="menu">
+        <a href="student-dashboard.html" class="menu-item active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a>
+        <a href="#" class="menu-item"><i class="fas fa-user-graduate"></i><span>Timetable</span></a>
+        <a href="student-assignment.html" class="menu-item"><i class="fas fa-chalkboard-teacher"></i><span>Assignments</span></a>
+        <a href="student-grade.html" class="menu-item"><i class="fas fa-book"></i><span>Grades</span></a>
+        <a href="student-reportcard.html" class="menu-item"><i class="fas fa-calendar"></i><span>Report Card</span></a>
+        <a href="student-sm.html" class="menu-item"><i class="fas fa-list"></i><span>Study Materials</span></a>
+        <a href="student-game.html" class="menu-item"><i class="fas fa-bell"></i><span>Gamification</span></a>
+        <a href="student-counselling.html" class="menu-item"><i class="fas fa-bus"></i><span>Counselling</span></a>
+        <a href="student-clubs.html" class="menu-item"><i class="fas fa-bed"></i><span>Clubs & Societies</span></a>
+        <a href="student-library.html" class="menu-item"><i class="fas fa-bed"></i><span>Library Access</span></a>
+        <a href="student-fee.html" class="menu-item"><i class="fas fa-bed"></i><span>Fee Status</span></a>
+        <a href="messages.html" class="menu-item"><i class="fas fa-bed"></i><span>Messages</span></a>
+        <a href="announcements.html" class="menu-item"><i class="fas fa-bed"></i><span>Announcements</span></a>
+        <a href="student-profile.html" class="menu-item"><i class="fas fa-bed"></i><span>Profile</span></a>
+      </nav>
+
+      
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button id="mobile-open" class="mobile-open" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+
+        <div class="search-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input id="searchInput" class="search" type="search" placeholder="Search anything here" />
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn"><i class="fas fa-bell"></i></button>
+          <button class="icon-btn"><i class="fas fa-comment-dots"></i></button>
+
+          <div class="profile">
+            <img src="https://via.placeholder.com/36" alt="avatar" class="avatar">
+            <div class="profile-info">
+              <div class="name">Luke J R</div>
+              <div class="role">Admin</div>
+            </div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+<!-- CONTENT -->
+<main class="content">
+  <h1 class="welcome">Class Timetable</h1>
+  <p class="sub">View your daily and weekly schedule here.</p>
+
+  <!-- FILTER SECTION -->
+  <section class="card filter-section">
+    <h3>Filter Timetable</h3>
+    <div class="filters">
+      <select>
+        <option selected>Select Day</option>
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+      </select>
+
+      <select>
+        <option selected>Select Class</option>
+        <option>JSS 1</option>
+        <option>JSS 2</option>
+        <option>SS 1</option>
+        <option>SS 2</option>
+      </select>
+
+      <select>
+        <option selected>Section</option>
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+      </select>
+
+      <button class="btn btn-blue">Show Timetable</button>
+    </div>
+  </section>
+
+  <!-- TIMETABLE TABLE -->
+  <section class="card timetable-card">
+    <h3>This Week’s Timetable</h3>
+
+    <table class="table timetable-table">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>8:00 - 9:00 AM</td>
+          <td>Mathematics<br><small>Mr. James</small></td>
+          <td>English<br><small>Mrs. Helen</small></td>
+          <td>Physics<br><small>Mr. David</small></td>
+          <td>Biology<br><small>Mrs. Faith</small></td>
+          <td>Economics<br><small>Mr. Tunde</small></td>
+        </tr>
+        <tr>
+          <td>9:00 - 10:00 AM</td>
+          <td>English</td>
+          <td>Mathematics</td>
+          <td>Chemistry</td>
+          <td>Geography</td>
+          <td>Computer</td>
+        </tr>
+        <tr>
+          <td>10:00 - 10:30 AM</td>
+          <td colspan="5" class="break">Break</td>
+        </tr>
+        <tr>
+          <td>10:30 - 11:30 AM</td>
+          <td>Biology</td>
+          <td>Physics</td>
+          <td>English</td>
+          <td>Mathematics</td>
+          <td>Literature</td>
+        </tr>
+        <tr>
+          <td>11:30 - 12:30 PM</td>
+          <td>Government</td>
+          <td>Economics</td>
+          <td>CRK</td>
+          <td>Civic</td>
+          <td>French</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="timetable-actions">
+      <button class="btn btn-pink"><i class="fas fa-download"></i> Download PDF</button>
+      <button class="btn btn-soft"><i class="fas fa-print"></i> Print Timetable</button>
+    </div>
+  </section>
+
+  <!-- NOTICE -->
+  <section class="card notice-card">
+    <h3>Upcoming Events</h3>
+    <ul class="notifications">
+      <li>
+        <div class="note-title">Mid-Term Exams Start</div>
+        <div class="note-meta">November 4, 2025</div>
+      </li>
+      <li>
+        <div class="note-title">Inter-House Sports</div>
+        <div class="note-meta">November 20, 2025</div>
+      </li>
+    </ul>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div>© <span id="year"></span> AMGCSS — All rights reserved</div>
+</footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
